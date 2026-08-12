@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "functions": {
+    "api/convert.py": {
+      "runtime": "python3.11",
+      "maxDuration": 300
+    }
+  },
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
